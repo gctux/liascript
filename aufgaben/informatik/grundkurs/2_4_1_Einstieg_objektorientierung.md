@@ -29,9 +29,7 @@ Gegeben sind die Beschreibungen der folgenden Klassen:
 <br>
 </details>
 
-- c) Schuhe haben eine Farbe, eine Größe und eine Bezeichnung. Man kann sie anziehen und putzen!
-
-<details>
+- c) Schuhe haben eine Farbe, eine Größe und eine Bezeichnung. Man kann sie anziehen und putzen!<details>
 <summary>Antwort anzeigen</summary>
 <br>
 ![](./images/schuh.svg)
