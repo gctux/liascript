@@ -117,10 +117,12 @@ funktion() # Ausgabe 9
 
 |                       | **Vorteile**                                    | **Nachteile**                                      |
 | --------------------- | ----------------------------------------------- | -------------------------------------------------- |
-| **globale Variablen** | Speicherplätze werden nicht unnötig belegt.<br> | Speicherplätze werden auf Dauer belegt.            |
-| **lokale Variablen**  | Variablen stehen überall zur Verfügung.         | Variablen stehen nur in der Funktion zur Verfügung |
+| **globale Variablen** | Variablen stehen überall zur Verfügung. | Speicherplätze werden auf Dauer belegt.            |
+| **lokale Variablen**  | Speicherplätze werden nicht unnötig belegt.         | Variablen stehen nur in der Funktion zur Verfügung |
 
 ## Funktionen mit Parametern und Rückgabewerten
+
+
 
 ### Parameter
 
