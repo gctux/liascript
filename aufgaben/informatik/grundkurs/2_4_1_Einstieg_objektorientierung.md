@@ -36,4 +36,6 @@ Gegeben sind die Beschreibungen der folgenden Klassen:
 <br>
 </details>
 
+
+
 Modellieren Sie jeweils das Klassendiagramm mit Dia!
