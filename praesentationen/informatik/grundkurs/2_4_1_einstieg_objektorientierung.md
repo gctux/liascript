@@ -9,7 +9,7 @@ edit: true
 
 tags: GK Informatik, Programmieren in Python
 
-comment: Aufgaben zum Thema Einstieg Objektorientierung im GK Informatik.
+comment: Präsentation zum Thema Einstieg Objektorientierung im GK Informatik.
 
 link:     https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.css
 
