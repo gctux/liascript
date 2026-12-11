@@ -30,8 +30,8 @@ Hier ist ein Beispiel in Python, wie man die Summe von 1 bis n mit Iteration ber
 ```python
 def sum_iteration(n):
     result = 1
-    for i in range(n + 1):
-        result += i
+    for i in range(1,n):
+        result = result + (i+1)
     return result
 
 n = 5
