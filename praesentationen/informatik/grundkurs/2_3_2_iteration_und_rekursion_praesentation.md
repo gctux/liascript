@@ -25,17 +25,17 @@ In der Informatik gibt es für eine bestimmte Problemklasse zwei grundlegende Te
 
 **Iteration** ist ein wiederholter Prozess, bei dem eine Aufgabe in Schritten wiederholt wird, bis eine bestimmte Bedingung erfüllt ist. Dies geschieht in der Regel mithilfe von Schleifen, wie zum Beispiel einer `for`-Schleife oder einer `while`-Schleife.
 
-Hier ist ein Beispiel in Python, wie man die Summe von 0 bis n mit Iteration berechnet:
+Hier ist ein Beispiel in Python, wie man die Summe von 1 bis n mit Iteration berechnet:
 
 ```python
 def sum_iteration(n):
-    result = 0
+    result = 1
     for i in range(n + 1):
         result += i
     return result
 
 n = 5
-print("Summe von 0 bis", n, "mit Iteration:", sum_iteration(n))
+print("Summe von 1 bis", n, "mit Iteration:", sum_iteration(n))
 ```
 @Pyodide.eval
 
@@ -45,19 +45,19 @@ print("Summe von 0 bis", n, "mit Iteration:", sum_iteration(n))
 
 Die Rekursion besteht also aus zwei Hauptteilen: Dem Basisfall und dem rekursiven Fall. Der Basisfall liefert die endgültige Lösung, der rekursive Fall ermittelt die Lösung durch einen weiteren Aufruf der Funktion.
 
-Hier ist ein Beispiel in Python, wie man die Summe von 0 bis n mit Rekursion berechnet:
+Hier ist ein Beispiel in Python, wie man die Summe von 1 bis n mit Rekursion berechnet:
 
 ```python
 def sum_recursion(n):
 #Abbruchbedingung:
-    if n == 0:
-        return 0
+    if n == 1:
+        return 1
 #Rekursionsschritt
     else:
         return n + sum_recursion(n - 1)
 
 n = 5
-print("Summe von 0 bis", n, "mit Rekursion:", sum_recursion(n))
+print("Summe von 1 bis", n, "mit Rekursion:", sum_recursion(n))
 ```
 @Pyodide.eval
 
@@ -126,7 +126,7 @@ durch ihr Anfangsglied und ihre Rekursionsgleichung.
 def zahlenfolge_iteration(n):
     result = a1 # erstes Folgenglied
     for i in range(1,n):
-        result = f(result) # Reursionsgleichung
+        result = f(result) # Rekursionsgleichung
     return result
 ```
 
