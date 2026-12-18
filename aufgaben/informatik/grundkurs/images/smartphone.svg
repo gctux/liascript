@@ -1,18 +1,1 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
-<svg width="10cm" height="6cm" viewBox="65 83 197 118" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-  <g>
-    <rect style="fill: #ffffff" x="66" y="84" width="194.8" height="28"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="66" y="84" width="194.8" height="28"/>
-    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="163.4" y="103">Smartphone</text>
-    <rect style="fill: #ffffff" x="66" y="112" width="194.8" height="52"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="66" y="112" width="194.8" height="52"/>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="69" y="126">-bezeichnung: str</text>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="69" y="142">-preis: float</text>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="69" y="158">-diplayaufloesung: liste</text>
-    <rect style="fill: #ffffff" x="66" y="164" width="194.8" height="36"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="66" y="164" width="194.8" height="36"/>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="69" y="178">+klingeln()</text>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="69" y="194">+videosAbspielen()</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="329" height="228" viewBox="0 0 329 228" fill="#1e3448" font-family="monospace" font-size="15"><style>svg:root{background-color:#fff;color:#1a304e}</style><title>Klassendiagramm</title><path d="M16 16h297v196h-297Z" stroke="#344a5d" stroke-width="2" fill="#fffefa"/><path d="M16 16h297v44h-297Z" stroke="#344a5d" stroke-width="2" fill="#dfeaf5"/><path d="M16 148h297" stroke="#344a5d" stroke-width="2" fill="none"/><text x="164.5" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18">Smartphone</text><text x="30" y="85">+ bezeichnung : str</text><text x="30" y="109">+ preis : float</text><text x="30" y="133">+ displayaufloesung : liste</text><text x="30" y="173">+ klingeln() : None</text><text x="30" y="197">+ videoAbspielen() : None</text></svg>
