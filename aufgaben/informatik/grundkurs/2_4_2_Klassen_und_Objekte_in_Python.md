@@ -88,6 +88,20 @@ class Hund:
     def wirdGesund(self):
         self.krank = False
         print(self.name,"wurde gesund.")
+    
+    def __str__(self):
+        r = "Name: " + self.name + "\n" # "\n" Zeilenumbruch
+        r = r + "Alter: " + str(self.alter) + "\n"
+        if self.istKrank():
+            r += (self.name + " ist krank.\n")
+        else:
+            r += (self.name + " ist gesund.\n")
+        if self.hungrig:
+            r += (self.name + " ist hungrig.\n")
+        else:
+            r += (self.name + " ist satt.\n")
+        return r
+    
         
         
 hund1 = Hund("Mephisto",2,False,True)
@@ -179,18 +193,73 @@ class Hund:
         self.krank = False
         print(self.name,"wurde gesund.")
         
+    def __str__(self):
+        r = "Name: " + self.name + "\n" # "\n" Zeilenumbruch
+        r = r + "Alter: " + str(self.alter) + "\n"
+        if self.istKrank():
+            r += (self.name + " ist krank.\n")
+        else:
+            r += (self.name + " ist gesund.\n")
+        if self.hungrig:
+            r += (self.name + " ist hungrig.\n")
+        else:
+            r += (self.name + " ist satt.\n")
+        return r
         
-hund1 = Hund("Mephisto",2,False,True)
-print(hund1)
-hund1.bellt()
-hund1.frisst()
-hund1.frisst()
-hund1.fangen("Tennisball")
-hund1.frisst()
-hund1.frisst()
-hund1.wirdKrank()
-hund1.wirdGesund()
+        
+class Tierarzt:
+    
+    def __init__(self, name, imUrlaub = False):
+        self.name = name
+        self.imUrlaub = imUrlaub
+        
+    def inDenUrlaub(self):
+        self.Urlaub = True
+        print(self.name, "ist jetzt im Urlaub.")
+        
+    def zurueck(self):
+        self.Urlaub = False
+        print(self.name, "ist jetzt aus dem Urlaub zurück.")
+        
+    def untersucht(self, hund):
+        if self.imUrlaub:
+            print(self.name,"ist im Urlaub.")
+        else:
+            if hund.istKrank():
+                print(hund.name,"ist krank.")
+            else:
+                print(hund.name,"ist krank.")                
+                
+    def behandelt(self, hund):
+        if self.imUrlaub:
+            print(self.name,"ist im Urlaub.")
+        else:
+            self.untersucht(hund)
+                  
+    def __str__(self):
+        r = "Name: " + self.name + "\n" # "\n" Zeilenumbruch
+        if self.imUrlaub:
+            r += (self.name + " ist im Urlaub.\n")
+        else:
+            r += (self.name + " ist zu Hause.\n")
+        return r 
+            
+dolittle = Tierarzt("Dr. Dolittle")
+print(dolittle)
 
+jip = Hund("Jip", 3, False, False)
+print(jip)
+
+jip.fangen("Ball")
+jip.frisst()
+jip.wirdKrank()
+dolittle.untersucht(jip)
+dolittle.behandelt(jip)
+jip.fangen("Stöckchen")
+
+        
+print(jip)
+print(dolittle)
 ```
 @Pyodide.eval
 ****************************************
