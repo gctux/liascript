@@ -97,7 +97,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Pyodide/master/README.md
 
             <h3>Objekt: Optimus Prime (Peterbilt 379 Semi Truck)</h3>
 
-            <img src="https://i.pinimg.com/originals/f0/bb/16/f0bb16e4b794c2f21ae05613b454d305.jpg">
+            <img src="https://i.ytimg.com/vi/om0G7Jp1afA/maxresdefault.jpg">
 
 	            <ul>
 		            <li>Gewicht: 9,1 Tonnen</li>
