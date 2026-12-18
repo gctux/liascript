@@ -25,6 +25,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Pyodide/master/README.md
 Ein Hund besitzt verschiedene Eigenschaften, die seinen Zustand beschreiben, und er kann bestimmte Handlungen ausführen. Jeder Hund hat einen Namen und ein bestimmtes Alter. Außerdem kann er hungrig sein und manchmal auch krank. Zu den typischen Verhaltensweisen eines gehören, dass er bellen kann, wenn er aufgeregt ist und dass er frisst, wenn er Hunger hat.  Viele Hunde fangen gern Gegenstände wie Bälle oder Stöckchen und sind danach hungrig.
 
 UML-Diagramm für eine Klasse Hund:
+
 ![](./images/hund.svg)
 
 a) Implementieren Sie die Klasse Hund in Python (hund.py) und füllen Sie die Methoden mit sinnvollem Inhalt:
@@ -125,8 +126,7 @@ hund1.wirdGesund()
 
 Da Hunde leider offensichtlich krank werden können, muss es Tierarzt geben, die diese behandeln können. In dem Modell, das für die folgenden Aufgaben verwendet wird, hat der Tierarzt einen Namen und kann entweder im Urlaub sein oder eben nicht. Der Tierarzt kann mit einer Untersuchung feststellen, ob der Hund krank ist und kann mit einer Behandlung den Gesundheitszustand des Hundes positiv beeinflussen. Außerdem kann der Tierarzt in den Urlaub fahren und zurück kommen.
 
-![](hund_tierarzt.svg)
-
+![](./images/hund_tierarzt.svg)
 
 
 
