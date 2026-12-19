@@ -155,10 +155,10 @@ class Fahrzeug:
     # __str__
     def __str__(self):
         r = "Name: " + self.name + "\n" # "\n" Zeilenumbruch
-        r = r + "Gewicht: " + str(self.gewicht) + "Tonnen\n"
-        r = r + "Leistung: " + str(self.leistung) + "PS\n"
+        r = r + "Gewicht: " + str(self.gewicht) + " Tonnen\n"
+        r = r + "Leistung: " + str(self.leistung) + " PS\n"
         r = r + "Farbe: " + self.farbe + "\n"
-        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + "km/h\n"
+        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + " km/h\n"
         return r
         
     
@@ -218,10 +218,10 @@ class Fahrzeug:
     # __str__
     def __str__(self):
         r = "Name: " + self.name + "\n" # "\n" Zeilenumbruch
-        r = r + "Gewicht: " + str(self.gewicht) + "Tonnen\n"
-        r = r + "Leistung: " + str(self.leistung) + "PS\n"
+        r = r + "Gewicht: " + str(self.gewicht) + " Tonnen\n"
+        r = r + "Leistung: " + str(self.leistung) + " PS\n"
         r = r + "Farbe: " + self.farbe + "\n"
-        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + "km/h\n"
+        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + " km/h\n"
         return r
         
     
@@ -237,10 +237,10 @@ class Fahrzeug:
 class Person:
     
     # Konstruktor
-    def __init__(self, n, g, f):
-        self.name = n
-        self.geburtsdatum = g
-        self.fahrerlaubnis = f
+    def __init__(self, name, geburtsdatum, fahrerlaubnis):
+        self.name = name
+        self.geburtsdatum = geburtsdatum
+        self.fahrerlaubnis = fahrerlaubnis
         
     # __str__
     def __str__(self):
