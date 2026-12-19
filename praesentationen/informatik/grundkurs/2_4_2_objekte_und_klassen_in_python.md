@@ -93,12 +93,12 @@ bumblebee.ausgabe()
 class Fahrzeug:
     
     # Konstruktor
-    def __init__(self, n, m, l, f, g):
-        self.name = n
-        self.gewicht = m
-        self.leistung = l
-        self.farbe = f
-        self.geschwindigkeit = g
+    def __init__(self, name, gewicht, leistung, farbe, geschwindigkeit):
+        self.name = name
+        self.gewicht = gewicht
+        self.leistung = leistung
+        self.farbe = farbe
+        self.geschwindigkeit = geschwindigkeit
     
     # Methoden
     def geschwindigkeitAendern(self, wert):
@@ -144,21 +144,21 @@ bumblebee.ausgabe()
 
 class Fahrzeug:
     
-    # Konstruktor
-    def __init__(self, n, m, l, f, g):
-        self.name = n
-        self.gewicht = m
-        self.leistung = l
-        self.farbe = f
-        self.geschwindigkeit = g
+     # Konstruktor
+    def __init__(self, name, gewicht, leistung, farbe, geschwindigkeit):
+        self.name = name
+        self.gewicht = gewicht
+        self.leistung = leistung
+        self.farbe = farbe
+        self.geschwindigkeit = geschwindigkeit
     
     # __str__
     def __str__(self):
         r = "Name: " + self.name + "\n" # "\n" Zeilenumbruch
-        r = r + "Gewicht: " + str(self.gewicht) + "\n"
-        r = r + "Leistung: " + str(self.leistung) + "\n"
+        r = r + "Gewicht: " + str(self.gewicht) + "Tonnen\n"
+        r = r + "Leistung: " + str(self.leistung) + "PS\n"
         r = r + "Farbe: " + self.farbe + "\n"
-        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + "\n"
+        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + "km/h\n"
         return r
         
     
@@ -208,20 +208,20 @@ print(bumblebee)
 class Fahrzeug:
     
     # Konstruktor
-    def __init__(self, n, m, l, f, g):
-        self.name = n
-        self.gewicht = m
-        self.leistung = l
-        self.farbe = f
-        self.geschwindigkeit = g
+    def __init__(self, name, gewicht, leistung, farbe, geschwindigkeit):
+        self.name = name
+        self.gewicht = gewicht
+        self.leistung = leistung
+        self.farbe = farbe
+        self.geschwindigkeit = geschwindigkeit
     
     # __str__
     def __str__(self):
         r = "Name: " + self.name + "\n" # "\n" Zeilenumbruch
-        r = r + "Gewicht: " + str(self.gewicht) + "\n"
-        r = r + "Leistung: " + str(self.leistung) + "\n"
+        r = r + "Gewicht: " + str(self.gewicht) + "Tonnen\n"
+        r = r + "Leistung: " + str(self.leistung) + "PS\n"
         r = r + "Farbe: " + self.farbe + "\n"
-        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + "\n"
+        r = r + "Geschwindigkeit: " + str(self.geschwindigkeit) + "km/h\n"
         return r
         
     
